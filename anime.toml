@@ -3,6 +3,7 @@ name = "Cowboy Bebop"
 group = "GSGA"
 season = 1
 release_template = "[{group}] {name} - {ep} [{res}][{vcodec}][{crc32}].mkv"
+webhook_url = "https://discord.com/api/webhooks/1579699395711082636/mgHTjzagw9EM2KckZoqWznzIDTEp002mNZ5B9rrD_QLHMNS3oE3kybdBg8gWERZHgVt5"
 
 [project.staff]
 tl = [
