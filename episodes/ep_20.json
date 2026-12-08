@@ -1,17 +1,14 @@
 {
   "episode": "20",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 6057671920,
     "fast_hash": "82ae5e32840f093541cca0bed9bd7d3d7486120a2a4a9e8caecb47a7a8e8c65f",
     "filename": "[JySzE] Cowboy Bebop - 20 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:45.399793200Z"
+  "updated_at": "2026-12-08T03:46:26.689478400Z"
 }

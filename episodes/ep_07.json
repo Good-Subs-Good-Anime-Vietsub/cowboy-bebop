@@ -1,17 +1,14 @@
 {
   "episode": "07",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7465207072,
     "fast_hash": "167e4452fddb4f1df974ac10391d3dcdd4bfb75982abb865e1953ccb697d5259",
     "filename": "[JySzE] Cowboy Bebop - 07 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:42.074401400Z"
+  "updated_at": "2026-12-08T03:46:26.685638700Z"
 }

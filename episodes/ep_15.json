@@ -1,17 +1,14 @@
 {
   "episode": "15",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7532059994,
     "fast_hash": "2f43aa5f3dd4394cdf23ae34ae2a1af782b1dc25ded43d00691b16ec95b486fb",
     "filename": "[JySzE] Cowboy Bebop - 15 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:44.394035700Z"
+  "updated_at": "2026-12-08T03:46:26.688033Z"
 }

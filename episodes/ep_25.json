@@ -1,17 +1,14 @@
 {
   "episode": "25",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7341812927,
     "fast_hash": "955346529625933033b0c06937e56ffcb043cbf45bd8c8ee6e4e6531d3e9ee3b",
     "filename": "[JySzE] Cowboy Bebop - 25 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:46.608316900Z"
+  "updated_at": "2026-12-08T03:46:26.692439300Z"
 }

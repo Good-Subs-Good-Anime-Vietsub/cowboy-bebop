@@ -1,17 +1,14 @@
 {
   "episode": "09",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7636918424,
     "fast_hash": "77a3f658138f2c223b4fa64359c162ed15c2701bcd1424ebf5aace19a53de15d",
     "filename": "[JySzE] Cowboy Bebop - 09 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:42.553604400Z"
+  "updated_at": "2026-12-08T03:46:26.686250200Z"
 }

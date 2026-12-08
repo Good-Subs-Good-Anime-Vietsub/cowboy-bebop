@@ -1,17 +1,14 @@
 {
   "episode": "05",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7462445572,
     "fast_hash": "8a853b4f33fa5aa227fd021a336a2677b07bfbe96e17e112c3abe9a287e61e8d",
     "filename": "[JySzE] Cowboy Bebop - 05 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:41.495423900Z"
+  "updated_at": "2026-12-08T03:46:26.685136700Z"
 }

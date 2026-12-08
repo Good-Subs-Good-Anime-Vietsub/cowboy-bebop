@@ -1,17 +1,14 @@
 {
   "episode": "Mish-mash",
-  "state": "translating",
-  "version": 1,
+  "state": "translated",
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 1285294831,
     "fast_hash": "07533d8e9d5bb0371a03b0ecd85a5e4f25a3f97907f554a958e76f7f01d0c528",
     "filename": "Cowboy Bebop XX - Mish-Mash Blues.mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:47.121665800Z"
+  "updated_at": "2026-12-08T03:46:26.693025600Z"
 }

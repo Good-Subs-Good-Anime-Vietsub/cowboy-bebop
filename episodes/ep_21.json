@@ -1,17 +1,14 @@
 {
   "episode": "21",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 8221709036,
     "fast_hash": "ddda15a6b8ab11b275aa02c0259008541f625670f281c2bf5bba4356bf387a18",
     "filename": "[JySzE] Cowboy Bebop - 21 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:45.541638700Z"
+  "updated_at": "2026-12-08T03:46:26.691264800Z"
 }

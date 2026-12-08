@@ -1,17 +1,14 @@
 {
   "episode": "08",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7396399066,
     "fast_hash": "a308de489104991358faec9b97deba527f1a49ed130bc881093dcc438cbdad1e",
     "filename": "[JySzE] Cowboy Bebop - 08 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:42.278139400Z"
+  "updated_at": "2026-12-08T03:46:26.685941400Z"
 }

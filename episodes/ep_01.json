@@ -1,17 +1,16 @@
 {
   "episode": "01",
-  "state": "ready_to_upload",
-  "version": 1,
+  "state": "translated",
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 8456109152,
     "fast_hash": "c5830487f967a5bfa923b3920dc29c63a15786b96736f8336b44771e76752958",
     "filename": "[JySzE] Cowboy Bebop - 01 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
+  "release_filename": "[GSGA] Cowboy Bebop - 01 [1080p][AVC][C7ACD813].mkv",
+  "crc32": "C7ACD813",
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:28:37.019389500Z"
+  "updated_at": "2026-12-08T03:46:26.684220600Z"
 }

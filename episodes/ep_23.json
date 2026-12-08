@@ -1,17 +1,14 @@
 {
   "episode": "23",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7890421191,
     "fast_hash": "ee21754c1e64e5cbb9d2c7526a072dc7d855f3977b5bf122b57b7c572bcc65f5",
     "filename": "[JySzE] Cowboy Bebop - 23 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:46.077417700Z"
+  "updated_at": "2026-12-08T03:46:26.691858100Z"
 }

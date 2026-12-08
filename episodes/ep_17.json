@@ -1,17 +1,14 @@
 {
   "episode": "17",
   "state": "translated",
-  "version": 1,
+  "version": "1",
   "raw_fingerprint": {
     "file_size": 7529846417,
     "fast_hash": "c78663442223dd198adfa80b5d85ad5869c11cf6f50065892b531081d4fe4d5f",
     "filename": "[JySzE] Cowboy Bebop - 17 [v3].mkv"
   },
   "qc_notes": [],
-  "release_filename": null,
-  "crc32": null,
-  "telegram_link": null,
   "op_file": null,
   "ed_file": null,
-  "updated_at": "2026-12-08T03:27:44.798681500Z"
+  "updated_at": "2026-12-08T03:46:26.688600200Z"
 }
