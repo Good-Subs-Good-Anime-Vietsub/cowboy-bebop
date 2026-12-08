@@ -1,0 +1,154 @@
+name: Discord Progress Notify
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'episodes/*.json'
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Send Discord progress update
+        env:
+          WEBHOOK: ${{ secrets.GSGA_DISCORD_WEBHOOK }}
+          COMMIT_AUTHOR: ${{ github.event.head_commit.author.name }}
+          REPO_NAME: ${{ github.repository }}
+        run: |
+          python3 - << 'PY'
+          import glob, json, os, subprocess, tomllib, urllib.request
+
+          webhook = os.environ.get("WEBHOOK", "").strip()
+          if not webhook:
+              print("GSGA_DISCORD_WEBHOOK is not set; skipping notify.")
+              raise SystemExit(0)
+
+          group = "GSGA"
+          anime_name = os.environ.get("REPO_NAME", "Anime")
+          if os.path.exists("anime.toml"):
+              with open("anime.toml", "rb") as f:
+                  cfg = tomllib.load(f)
+                  proj = cfg.get("project", {})
+                  group = proj.get("group", group)
+                  anime_name = proj.get("name", anime_name)
+
+          try:
+              diff_out = subprocess.check_output(
+                  ["git", "diff", "--name-only", "HEAD~1", "HEAD", "--", "episodes/*.json"],
+                  text=True,
+              )
+          except Exception:
+              diff_out = subprocess.check_output(
+                  ["git", "ls-files", "episodes/*.json"], text=True
+              )
+
+          changed = sorted(l.strip() for l in diff_out.splitlines() if l.strip())
+
+          STATE_VI = {
+              "raw_ready": "Chưa làm",
+              "translating": "Chưa làm",
+              "translated": "Đã dịch",
+              "timing_typesetting": "Đã dịch",
+              "ts_done": "Đã TS",
+              "qc_pending": "Đã TS",
+              "qc_rejected": "Cần sửa QC",
+              "qc_passed": "Đã QC",
+              "ready_to_upload": "Đã QC",
+              "uploaded": "Đã Up",
+              "published": "Đã Up",
+          }
+
+          lines = []
+          for p in changed:
+              if not os.path.exists(p):
+                  continue
+              try:
+                  with open(p, "r", encoding="utf-8") as f:
+                      new_rec = json.load(f)
+              except Exception:
+                  continue
+
+              old_rec = None
+              try:
+                  old_raw = subprocess.check_output(
+                      ["git", "show", f"HEAD~1:{p}"], text=True, stderr=subprocess.DEVNULL
+                  )
+                  old_rec = json.loads(old_raw)
+              except Exception:
+                  pass
+
+              ep = str(new_rec.get("episode", "?"))
+              label = f"Tập {ep}" if ep.isdigit() else ep
+              new_ver = str(new_rec.get("version", "1")).lstrip("vV") or "1"
+              new_st = new_rec.get("state", "raw_ready")
+              new_vi = STATE_VI.get(new_st, new_st)
+              ver_tag = f" v{new_ver}" if new_ver != "1" else ""
+
+              if old_rec is None:
+                  lines.append(f"• **{label}{ver_tag}** → `{new_vi}`")
+              else:
+                  old_ver = str(old_rec.get("version", "1")).lstrip("vV") or "1"
+                  old_st = old_rec.get("state", "raw_ready")
+                  old_vi = STATE_VI.get(old_st, old_st)
+                  if old_vi != new_vi or old_ver != new_ver:
+                      lines.append(f"• **{label}{ver_tag}**: `{old_vi}` → **`{new_vi}`**")
+
+          if not lines:
+              print("No episode state/version changes; skipping.")
+              raise SystemExit(0)
+
+          # Tính tổng tiến độ 4 mốc của cả bộ
+          ep_files = sorted(glob.glob("episodes/*.json"))
+          total = len(ep_files)
+          tl = ts = qc = up = 0
+          for ef in ep_files:
+              try:
+                  with open(ef, "r", encoding="utf-8") as f:
+                      r = json.load(f)
+                  st = r.get("state", "raw_ready")
+                  if st in ("translated", "timing_typesetting", "ts_done", "qc_pending", "qc_rejected", "qc_passed", "ready_to_upload", "uploaded", "published"):
+                      tl += 1
+                  if st in ("ts_done", "qc_pending", "qc_rejected", "qc_passed", "ready_to_upload", "uploaded", "published"):
+                      ts += 1
+                  if st in ("qc_passed", "ready_to_upload", "uploaded", "published"):
+                      qc += 1
+                  if st in ("uploaded", "published"):
+                      up += 1
+              except Exception:
+                  pass
+
+          desc = "\n".join(lines[:15])
+          if len(lines) > 15:
+              desc += f"\n... và {len(lines) - 15} tập khác"
+          desc += f"\n\n📊 **Tổng tiến độ**: Dịch `{tl}/{total}` · TS `{ts}/{total}` · QC `{qc}/{total}` · Up `{up}/{total}`"
+
+          payload = {
+              "embeds": [
+                  {
+                      "title": f"📺 [{group}] {anime_name} — Cập nhật tiến độ",
+                      "description": desc,
+                      "color": 5793266,
+                      "footer": {
+                          "text": f"Cập nhật bởi {os.environ.get('COMMIT_AUTHOR', 'Team')}"
+                      },
+                  }
+              ]
+          }
+          req = urllib.request.Request(
+              webhook,
+              data=json.dumps(payload).encode("utf-8"),
+              headers={
+                  "Content-Type": "application/json",
+                  "User-Agent": "CMS-AIO-Notify/1.0",
+              },
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              print("Discord notified:", resp.status)
+          PY
