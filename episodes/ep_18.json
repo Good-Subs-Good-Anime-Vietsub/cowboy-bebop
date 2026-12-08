@@ -1,12 +1,17 @@
 {
   "episode": "18",
   "state": "translated",
-  "raw_fingerprint": null,
+  "version": 1,
+  "raw_fingerprint": {
+    "file_size": 7467827389,
+    "fast_hash": "c98cf036bd2bdee62fbbbf01a872a29bc98d5ccfda99a91225634c6ecd770ea4",
+    "filename": "[JySzE] Cowboy Bebop - 18 [v3].mkv"
+  },
   "qc_notes": [],
   "release_filename": null,
   "crc32": null,
   "telegram_link": null,
-  "op_file": "OP.ass",
-  "ed_file": "ED.ass",
-  "updated_at": "2026-12-07T17:06:49.561332500Z"
+  "op_file": null,
+  "ed_file": null,
+  "updated_at": "2026-12-08T03:27:45.002722200Z"
 }

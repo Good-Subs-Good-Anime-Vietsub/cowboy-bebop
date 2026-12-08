@@ -1,10 +1,17 @@
 {
   "episode": "Session #0",
   "state": "translating",
-  "raw_fingerprint": null,
+  "version": 1,
+  "raw_fingerprint": {
+    "file_size": 4402248728,
+    "fast_hash": "32f5ba9c02649de24e034bc21f7a98a50e758d4930c97663c03afcbe15777d6d",
+    "filename": "Session #0.mkv"
+  },
   "qc_notes": [],
   "release_filename": null,
   "crc32": null,
   "telegram_link": null,
-  "updated_at": "2026-12-07T16:37:58.036916200Z"
+  "op_file": null,
+  "ed_file": null,
+  "updated_at": "2026-12-08T03:27:47.602792900Z"
 }

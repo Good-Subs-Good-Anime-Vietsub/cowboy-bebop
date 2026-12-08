@@ -1,12 +1,17 @@
 {
   "episode": "19",
   "state": "translated",
-  "raw_fingerprint": null,
+  "version": 1,
+  "raw_fingerprint": {
+    "file_size": 7705242945,
+    "fast_hash": "f5c6f7023a230dc8e7a8b59fb3345aac0bd449036ae3a336de8e847c81cf8391",
+    "filename": "[JySzE] Cowboy Bebop - 19 [v3].mkv"
+  },
   "qc_notes": [],
   "release_filename": null,
   "crc32": null,
   "telegram_link": null,
-  "op_file": "OP.ass",
-  "ed_file": "ED.ass",
-  "updated_at": "2026-12-07T17:06:49.561593800Z"
+  "op_file": null,
+  "ed_file": null,
+  "updated_at": "2026-12-08T03:27:45.256582900Z"
 }

@@ -1,12 +1,17 @@
 {
   "episode": "10",
   "state": "translated",
-  "raw_fingerprint": null,
+  "version": 1,
+  "raw_fingerprint": {
+    "file_size": 8068169213,
+    "fast_hash": "c64b2b682472a7474fd9265e8f259d351f4a4cf284406968b461638c391affeb",
+    "filename": "[JySzE] Cowboy Bebop - 10 [v3].mkv"
+  },
   "qc_notes": [],
   "release_filename": null,
   "crc32": null,
   "telegram_link": null,
-  "op_file": "OP.ass",
-  "ed_file": "ED.ass",
-  "updated_at": "2026-12-07T17:06:49.559169Z"
+  "op_file": null,
+  "ed_file": null,
+  "updated_at": "2026-12-08T03:27:42.889164400Z"
 }

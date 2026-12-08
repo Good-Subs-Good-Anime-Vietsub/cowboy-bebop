@@ -1,12 +1,17 @@
 {
   "episode": "12",
   "state": "translated",
-  "raw_fingerprint": null,
+  "version": 1,
+  "raw_fingerprint": {
+    "file_size": 7080749102,
+    "fast_hash": "2a60652f383e56ef17eedb2ce738bec0c4f1d8df20c7e7ccb45ceeb48e1387de",
+    "filename": "[JySzE] Cowboy Bebop - 12 [v3].mkv"
+  },
   "qc_notes": [],
   "release_filename": null,
   "crc32": null,
   "telegram_link": null,
-  "op_file": "OP.ass",
-  "ed_file": "ED.ass",
-  "updated_at": "2026-12-07T17:06:49.559677500Z"
+  "op_file": null,
+  "ed_file": null,
+  "updated_at": "2026-12-08T03:27:43.423129800Z"
 }

@@ -1,10 +1,17 @@
 {
   "episode": "Movie",
   "state": "translating",
-  "raw_fingerprint": null,
+  "version": 1,
+  "raw_fingerprint": {
+    "file_size": 22400578279,
+    "fast_hash": "686e146a75bfee01494c04e97ea582318af68a28fb862d82127a7625829f9f53",
+    "filename": "[Arid] Cowboy Bebop - Knockin' on Heaven's Door v2 [00F4CDA0].mkv"
+  },
   "qc_notes": [],
   "release_filename": null,
   "crc32": null,
   "telegram_link": null,
-  "updated_at": "2026-12-07T16:27:57.354769200Z"
+  "op_file": null,
+  "ed_file": null,
+  "updated_at": "2026-12-08T03:27:47.380275100Z"
 }

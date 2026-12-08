@@ -1,12 +1,17 @@
 {
   "episode": "06",
   "state": "translated",
-  "raw_fingerprint": null,
+  "version": 1,
+  "raw_fingerprint": {
+    "file_size": 7387554187,
+    "fast_hash": "c1588430cdb0f8159e91278ea5ec4e941db74270a2451bc1848b54c8e4e2f2c8",
+    "filename": "[JySzE] Cowboy Bebop - 06 [v3].mkv"
+  },
   "qc_notes": [],
   "release_filename": null,
   "crc32": null,
   "telegram_link": null,
-  "op_file": "OP.ass",
-  "ed_file": "ED.ass",
-  "updated_at": "2026-12-07T17:06:49.558000900Z"
+  "op_file": null,
+  "ed_file": null,
+  "updated_at": "2026-12-08T03:27:41.788007Z"
 }
