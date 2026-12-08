@@ -1,0 +1,10 @@
+# Heavy local video/release files (never push to GitHub)
+01_raws/
+05_encoded/
+06_release/
+*.mkv
+*.mp4
+*.m2ts
+*.ts
+*.tmp
+logs/

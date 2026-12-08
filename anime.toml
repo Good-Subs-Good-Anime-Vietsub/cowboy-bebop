@@ -1,0 +1,48 @@
+[project]
+name = "Cowboy Bebop"
+group = "GSGA"
+season = 1
+release_template = "[{group}] {name} - {ep} [{res}][{vcodec}][{crc32}].mkv"
+
+[project.staff]
+tl = [
+    "KiOZ",
+    "moca",
+]
+ts = [
+    "KiOZ",
+    "moca",
+]
+qc = [
+    "KiOZ",
+    "moca",
+]
+encode = [
+    "KiOZ",
+    "moca",
+]
+
+[matching]
+raw_pattern = '(?i)(?:^|[\s._\-\[])(?:E|EP)?(\d{2,3})(?:v\d+)?(?:[\s._\-\]]|$)'
+sub_pattern = '(?i)(?:^|[\s._\-\[])(?:E|EP)?(\d{2,3})(?:v\d+)?(?:[\s._\-\]]|$)'
+
+[mux]
+keep_audio_langs = ["jpn"]
+drop_raw_subs = true
+default_audio_lang = "jpn"
+
+[[mux.sub_tracks]]
+role = "main"
+lang = "vie"
+track_name = "GSGA-VIE (ass)"
+default = true
+forced = false
+
+[encode]
+enabled = false
+mode = "softsub"
+vcodec = "libx265"
+crf = 18
+preset = "slow"
+pix_fmt = "yuv420p10le"
+audio_codec = "copy"
